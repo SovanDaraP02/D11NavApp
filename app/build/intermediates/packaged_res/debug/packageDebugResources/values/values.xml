@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="amber_accent">#BA7517</color>
+    <color name="black">#FF000000</color>
+    <color name="coral_accent">#D85A30</color>
+    <color name="divider">#E8E8F0</color>
+    <color name="purple_accent">#9580FF</color>
+    <color name="purple_dark">#534AB7</color>
+    <color name="purple_light">#EEEDFE</color>
+    <color name="purple_primary">#6C63FF</color>
+    <color name="status_bar">#1A1A2E</color>
+    <color name="surface">#F8F7FF</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="teal_accent">#1D9E75</color>
+    <color name="text_primary">#1A1A2E</color>
+    <color name="text_secondary">#6E6E8A</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">My App</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="go_to_profile">Go to Profile</string>
+    <string name="go_to_search">Go to Search</string>
+    <string name="go_to_settings">Go to Settings</string>
+    <string name="home">Home</string>
+    <string name="home_welcome_sub">Explore the app using the drawer menu or the buttons below.</string>
+    <string name="home_welcome_title">Welcome Back!</string>
+    <string name="menu_about">About</string>
+    <string name="menu_help">Help</string>
+    <string name="menu_refresh">Refresh</string>
+    <string name="menu_share">Share</string>
+    <string name="nav_header_subtitle">alex@example.com</string>
+    <string name="nav_header_title">Alex Johnson</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="profile">Profile</string>
+    <string name="profile_bio">Android Developer · Kotlin Enthusiast</string>
+    <string name="profile_email">alex@example.com</string>
+    <string name="profile_name">Alex Johnson</string>
+    <string name="search">Search</string>
+    <string name="search_button">Search</string>
+    <string name="search_hint">Search for anything…</string>
+    <string name="search_result_placeholder">Results will appear here</string>
+    <string name="settings">Settings</string>
+    <string name="settings_about">About</string>
+    <string name="settings_about_value">Day 11 Navigation Exercise</string>
+    <string name="settings_dark_mode">Dark Mode</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_version">App Version</string>
+    <string name="settings_version_value">1.0.0</string>
+    <style name="Theme.D11NavApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/purple_primary</item>
+        <item name="colorPrimaryVariant">@color/purple_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/teal_accent</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">@color/status_bar</item>
+        <item name="android:windowBackground">@color/surface</item>
+    </style>
+</resources>

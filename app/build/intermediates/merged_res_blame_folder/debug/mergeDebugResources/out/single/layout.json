@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.example.d11navapp-mergeDebugResources-46:/layout/fragment_search.xml",
+        "source": "com.example.d11navapp-main-49:/layout/fragment_search.xml"
+    },
+    {
+        "merged": "com.example.d11navapp-mergeDebugResources-46:/layout/nav_header.xml",
+        "source": "com.example.d11navapp-main-49:/layout/nav_header.xml"
+    },
+    {
+        "merged": "com.example.d11navapp-mergeDebugResources-46:/layout/fragment_settings.xml",
+        "source": "com.example.d11navapp-main-49:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.example.d11navapp-mergeDebugResources-46:/layout/activity_main.xml",
+        "source": "com.example.d11navapp-main-49:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.d11navapp-mergeDebugResources-46:/layout/fragment_profile.xml",
+        "source": "com.example.d11navapp-main-49:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.example.d11navapp-mergeDebugResources-46:/layout/fragment_home.xml",
+        "source": "com.example.d11navapp-main-49:/layout/fragment_home.xml"
+    }
+]
